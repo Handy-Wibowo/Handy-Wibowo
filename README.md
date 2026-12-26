@@ -13,7 +13,4 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Handy-Wibowo&" alt="Handy-Wibowo" /></p>
 
-## License
-
-MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE).
 
